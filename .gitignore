@@ -1,0 +1,30 @@
+# ── 工具链（体积巨大，不入库）──
+tools/
+ghidra_proj/
+*.gpr
+
+# ── 分析中间产物 ──
+work/
+logs/
+__pycache__/
+*.pyc
+*.pkl
+*.tsv
+*.json.bak
+
+# ── 第三方参考仓库（他人成果，不二次分发）──
+ref/
+
+# ── 编辑器 / 系统 / 本地 agent 状态 ──
+.vscode/
+.idea/
+.pi/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ── 本地凭据 ──
+.env
+*.token
+.netrc
